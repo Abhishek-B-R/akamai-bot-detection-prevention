@@ -1,0 +1,21 @@
+{
+  "name": "bot-detection-prevention",
+  "module": "index.ts",
+  "scripts": {
+    "start": "bun run index.ts",
+    "chrome": "bash scripts/start-chrome.sh",
+    "check": "bun run check.ts"
+  },
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "patchright": "^1.60.2",
+    "puppeteer-core": "^25.1.0"
+  }
+}

@@ -1,0 +1,4 @@
+.session/
+!.session/.gitkeep
+*.png
+node_modules/

@@ -25,7 +25,7 @@ const WIN_VIEWPORTS = [
 ] as const;
 
 function pick<T>(items: readonly T[]): T {
-  return items[Math.floor(Math.random() * items.length)];
+  return items[Math.floor(Math.random() * items.length)]!;
 }
 
 function buildMacFingerprint(): BrowserFingerprint {

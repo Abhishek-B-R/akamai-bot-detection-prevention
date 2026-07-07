@@ -7,7 +7,7 @@ async function main(): Promise<void> {
   const ip = await fetch("https://ifconfig.me/ip").then((r) => r.text());
   console.log(`[check] Public IP: ${ip.trim()}`);
 
-  const resp = await fetch(CONFIG.warmupUrl, {
+  const resp = await fetch(CONFIG.targetUrl, {
     headers: { "User-Agent": UA },
     redirect: "manual",
   });

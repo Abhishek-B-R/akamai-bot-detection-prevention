@@ -43,6 +43,7 @@ async function main(): Promise<void> {
     }
   } finally {
     await disconnectCdp(browser);
+    await browser.close()
   }
 }
 

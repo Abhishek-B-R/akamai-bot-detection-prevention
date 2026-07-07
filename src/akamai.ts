@@ -61,7 +61,7 @@ export async function isPageBlocked(page: Page): Promise<boolean> {
     const title = await page.title();
     if (BLOCK_TITLE_PATTERNS.some((p) => p.test(title))) return true;
 
-    const bodyText = await page.evaluate(() => document.body?.innerText?.slice(0, 2000) ?? "");
+    const bodyText = await page.evaluate(() => (globalThis as any).document?.body?.innerText?.slice(0, 2000) ?? "");
     if (BLOCK_BODY_PATTERNS.some((p) => p.test(bodyText)) && /denied|blocked|error/i.test(bodyText)) {
       return true;
     }
